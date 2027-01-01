@@ -54,14 +54,16 @@ Check the status of apache2
 ## OUTPUT:
 
 
-<img width="1278" height="591" alt="image" src="https://github.com/user-attachments/assets/69ac6cca-f2b8-42c2-aad2-8bc5786afc91" />
+<img width="1532" height="703" alt="image" src="https://github.com/user-attachments/assets/58bb9402-2963-4ce0-977c-4fc0f6dfbc57" />
+
 
 Invoke msfconsole:
 ## OUTPUT:
 
 
 
-<img width="1028" height="764" alt="image" src="https://github.com/user-attachments/assets/a41221ea-6f17-4c27-9678-cc48ec075412" />
+<img width="1460" height="1077" alt="Metasploit Console ASCII Honk" src="https://github.com/user-attachments/assets/12e9d915-eb6f-4a35-ac31-96cf4d5b3017" />
+
 
 Type help or a question mark "?" to see the list of all available commands you can use inside msfconsole.
 ## OUTPUT:
